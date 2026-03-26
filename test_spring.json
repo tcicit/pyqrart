@@ -1,0 +1,19 @@
+{
+    "text": "dieses Bl\u00fchen am Hang\nteile meine Freude\nmit dem Wind\n\nAngelika Holweger\n\nQuelle: https://www.haiku-heute.de/",
+    "output_dir": "/home/tci/Dokumente/Entwicklung/Python/art/pyqrart",
+    "fg_color": "#000000",
+    "bg_color": "#FFFFFF",
+    "shape": "round",
+    "size": 500,
+    "show_text": true,
+    "logo_path": "",
+    "logo_scale": 20,
+    "transparent": false,
+    "text_align": "left",
+    "font_size": 1.5,
+    "bold": false,
+    "italic": false,
+    "palette": "spring1",
+    "font": "Lobster",
+    "color_seed": 0
+}

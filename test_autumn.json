@@ -1,0 +1,19 @@
+{
+    "text": "die hecke wird kahl\nund die stimme des nachbarn\nbekommt ein gesicht\n\nLudmilla Pettke\n\nQuelle: https://www.haiku-heute.de/",
+    "output_dir": "/home/tci/Dokumente/Entwicklung/Python/art/pyqrart",
+    "fg_color": "#000000",
+    "bg_color": "#FFFFFF",
+    "shape": "round",
+    "size": 500,
+    "show_text": true,
+    "logo_path": "",
+    "logo_scale": 20,
+    "transparent": false,
+    "text_align": "left",
+    "font_size": 1.5,
+    "bold": false,
+    "italic": false,
+    "palette": "autumn1",
+    "font": "FreeMono",
+    "color_seed": 416163
+}
